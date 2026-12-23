@@ -1,0 +1,520 @@
+{
+ "name": "arc two sizes, inward, left",
+ "duration_s": 8.2,
+ "fps": 30,
+ "rig": {
+  "type": "bottom",
+  "arena_diameter_cm": 9.5,
+  "background": 1.0,
+  "bowl_outer_diameter_cm": 5.9,
+  "bowl_wall_cm": 0.1,
+  "n_water": 1.333,
+  "n_wall": 1.49,
+  "refraction": true
+ },
+ "fish": {
+  "age": "7 dpf",
+  "eye": {
+   "eye_radius_um": 450.0,
+   "eye_height_cm": 0.3,
+   "eye_separation_cm": 0.12,
+   "eye_axis_forward_deg": 26.5,
+   "eye_field_deg": 163.0
+  },
+  "pose": {
+   "x_cm": 0.0,
+   "y_cm": 0.0,
+   "heading_deg": 90.0
+  },
+  "trajectory": null,
+  "body_length_cm": 0.5,
+  "body_width_cm": 0.085,
+  "track_point_frac": 0.359
+ },
+ "view": {
+  "retina_orientation": true,
+  "pixels": 241,
+  "export_pixels": 801,
+  "topview_halfwidth_cm": 1.5
+ },
+ "stimuli": [
+  {
+   "name": "nasal 5deg",
+   "shape": "ellipse",
+   "frame": "fish",
+   "color": 0.0,
+   "on": [
+    [
+     2.8,
+     5.4
+    ]
+   ],
+   "distance_to": "edge",
+   "major_cm": 0.275,
+   "minor_cm": 0.0786,
+   "path": [
+    {
+     "t": 2.8,
+     "azimuth_deg": -40,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 2.8857,
+     "azimuth_deg": -40.0,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 2.9357,
+     "azimuth_deg": -40.669642857142854,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 2.9857,
+     "azimuth_deg": -42.142857142857146,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.0357,
+     "azimuth_deg": -43.61607142857143,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.0857,
+     "azimuth_deg": -44.285714285714285,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.2571,
+     "azimuth_deg": -44.285714285714285,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.3071,
+     "azimuth_deg": -44.955357142857146,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.3571,
+     "azimuth_deg": -46.42857142857143,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.4071,
+     "azimuth_deg": -47.901785714285715,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.4571,
+     "azimuth_deg": -48.57142857142857,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.6286,
+     "azimuth_deg": -48.57142857142857,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.6786,
+     "azimuth_deg": -49.24107142857143,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.7286,
+     "azimuth_deg": -50.714285714285715,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.7786,
+     "azimuth_deg": -52.1875,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.8286,
+     "azimuth_deg": -52.85714285714286,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.0,
+     "azimuth_deg": -52.85714285714286,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.05,
+     "azimuth_deg": -53.526785714285715,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.1,
+     "azimuth_deg": -55.0,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.15,
+     "azimuth_deg": -56.473214285714285,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.2,
+     "azimuth_deg": -57.14285714285714,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.3714,
+     "azimuth_deg": -57.14285714285714,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.4214,
+     "azimuth_deg": -57.8125,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.4714,
+     "azimuth_deg": -59.285714285714285,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.5214,
+     "azimuth_deg": -60.75892857142857,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.5714,
+     "azimuth_deg": -61.42857142857143,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.7429,
+     "azimuth_deg": -61.42857142857143,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.7929,
+     "azimuth_deg": -62.098214285714285,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.8429,
+     "azimuth_deg": -63.57142857142857,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.8929,
+     "azimuth_deg": -65.04464285714286,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.9429,
+     "azimuth_deg": -65.71428571428572,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 5.1143,
+     "azimuth_deg": -65.71428571428572,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 5.1643,
+     "azimuth_deg": -66.38392857142857,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 5.2143,
+     "azimuth_deg": -67.85714285714286,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 5.2643,
+     "azimuth_deg": -69.33035714285714,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 5.3143,
+     "azimuth_deg": -70.0,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 5.4,
+     "azimuth_deg": -70,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    }
+   ]
+  },
+  {
+   "name": "rear 10deg",
+   "shape": "ellipse",
+   "frame": "fish",
+   "color": 0.0,
+   "on": [
+    [
+     2.8,
+     5.4
+    ]
+   ],
+   "distance_to": "edge",
+   "major_cm": 0.551,
+   "minor_cm": 0.157,
+   "path": [
+    {
+     "t": 2.8,
+     "azimuth_deg": -128,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 2.8857,
+     "azimuth_deg": -128.0,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 2.9357,
+     "azimuth_deg": -127.33035714285714,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 2.9857,
+     "azimuth_deg": -125.85714285714286,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.0357,
+     "azimuth_deg": -124.38392857142857,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.0857,
+     "azimuth_deg": -123.71428571428571,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.2571,
+     "azimuth_deg": -123.71428571428571,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.3071,
+     "azimuth_deg": -123.04464285714286,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.3571,
+     "azimuth_deg": -121.57142857142857,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.4071,
+     "azimuth_deg": -120.09821428571429,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.4571,
+     "azimuth_deg": -119.42857142857143,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.6286,
+     "azimuth_deg": -119.42857142857143,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.6786,
+     "azimuth_deg": -118.75892857142857,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.7286,
+     "azimuth_deg": -117.28571428571429,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.7786,
+     "azimuth_deg": -115.8125,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 3.8286,
+     "azimuth_deg": -115.14285714285714,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.0,
+     "azimuth_deg": -115.14285714285714,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.05,
+     "azimuth_deg": -114.47321428571429,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.1,
+     "azimuth_deg": -113.0,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.15,
+     "azimuth_deg": -111.52678571428572,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.2,
+     "azimuth_deg": -110.85714285714286,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.3714,
+     "azimuth_deg": -110.85714285714286,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.4214,
+     "azimuth_deg": -110.1875,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.4714,
+     "azimuth_deg": -108.71428571428572,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.5214,
+     "azimuth_deg": -107.24107142857143,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.5714,
+     "azimuth_deg": -106.57142857142857,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.7429,
+     "azimuth_deg": -106.57142857142857,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.7929,
+     "azimuth_deg": -105.90178571428572,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.8429,
+     "azimuth_deg": -104.42857142857143,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.8929,
+     "azimuth_deg": -102.95535714285714,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 4.9429,
+     "azimuth_deg": -102.28571428571428,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 5.1143,
+     "azimuth_deg": -102.28571428571428,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 5.1643,
+     "azimuth_deg": -101.61607142857143,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 5.2143,
+     "azimuth_deg": -100.14285714285714,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 5.2643,
+     "azimuth_deg": -98.66964285714286,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 5.3143,
+     "azimuth_deg": -98.0,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    },
+    {
+     "t": 5.4,
+     "azimuth_deg": -98,
+     "distance_cm": 0.9,
+     "orientation_deg": 90.0
+    }
+   ]
+  }
+ ]
+}

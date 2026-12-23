@@ -1,0 +1,106 @@
+{
+ "name": "bowl, head-fixed",
+ "duration_s": 6.0,
+ "fps": 30,
+ "rig": {
+  "type": "bowl",
+  "arena_diameter_cm": 9.5,
+  "background": 1.0,
+  "bowl_outer_diameter_cm": 5.9,
+  "bowl_wall_cm": 0.1,
+  "n_water": 1.333,
+  "n_wall": 1.49,
+  "refraction": true
+ },
+ "fish": {
+  "age": "7 dpf",
+  "eye": {
+   "eye_radius_um": 450.0,
+   "eye_height_cm": 0.4,
+   "eye_separation_cm": 0.12,
+   "eye_axis_forward_deg": 26.5,
+   "eye_field_deg": 163.0
+  },
+  "pose": {
+   "x_cm": 0.0,
+   "y_cm": 0.0,
+   "heading_deg": 90.0
+  },
+  "trajectory": null,
+  "body_length_cm": 0.5,
+  "body_width_cm": 0.085,
+  "track_point_frac": 0.359
+ },
+ "view": {
+  "retina_orientation": true,
+  "pixels": 241,
+  "export_pixels": 801,
+  "topview_halfwidth_cm": 3.2
+ },
+ "stimuli": [
+  {
+   "name": "dot 3 mm, around the left side",
+   "shape": "dot",
+   "frame": "bowl",
+   "color": 0.0,
+   "on": [],
+   "distance_to": "edge",
+   "diameter_cm": 0.3,
+   "path": [
+    {
+     "t": 0,
+     "bowl_az_deg": 120,
+     "height_cm": 1.2,
+     "angle_deg": 0
+    },
+    {
+     "t": 6,
+     "bowl_az_deg": 250,
+     "height_cm": 1.2,
+     "angle_deg": 0
+    }
+   ]
+  },
+  {
+   "name": "ellipse, front right, high",
+   "shape": "ellipse",
+   "frame": "bowl",
+   "color": 0.0,
+   "on": [],
+   "distance_to": "edge",
+   "major_cm": 0.8,
+   "minor_cm": 0.25,
+   "path": [
+    {
+     "t": 0,
+     "bowl_az_deg": 60,
+     "height_cm": 2.2,
+     "angle_deg": 0
+    }
+   ]
+  },
+  {
+   "name": "dot, low, rising",
+   "shape": "dot",
+   "frame": "bowl",
+   "color": 0.0,
+   "on": [],
+   "distance_to": "edge",
+   "diameter_cm": 0.3,
+   "path": [
+    {
+     "t": 0,
+     "bowl_az_deg": 330,
+     "height_cm": 0.3,
+     "angle_deg": 0
+    },
+    {
+     "t": 6,
+     "bowl_az_deg": 330,
+     "height_cm": 2.4,
+     "angle_deg": 0
+    }
+   ]
+  }
+ ]
+}

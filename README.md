@@ -1,0 +1,144 @@
+# retina_app
+
+See what a visual stimulus looks like on the retina of a larval zebrafish.
+
+Describe a rig, a fish and the stimuli, and the app shows, frame by frame, the image on each eye next to a top
+view of the scene. Export the result as a movie (MP4) or a single frame (PDF).
+
+![The app showing what one 21 dpf larva sees of four tank mates: the image on each retina, and a top view of the dish](docs/images/screenshot.png)
+
+*The bundled example: five 21 dpf larvae swimming freely. Left and middle: the image on each retina of fish 1;
+right: the top view, with fish 1 (green) drawn from the camera movie. The 21 dpf eye settings are, for now,
+the 7 dpf values (see Good to know).*
+
+## Install
+
+Works on macOS, Windows and Linux. Needs Python 3.9 or newer ([python.org](https://www.python.org/downloads/)).
+On Windows, `py --list` shows which versions you have.
+
+1. Get the code: `git clone https://github.com/harpazone/retina-app-public.git`, or **Code > Download ZIP** on
+   GitHub and unzip it.
+2. Open a terminal in the folder you just cloned or unzipped and make a Python environment for the app:
+
+   | macOS / Linux | Windows |
+   |---|---|
+   | `python3 -m venv .venv` | `py -m venv .venv` |
+   | `source .venv/bin/activate` | `.venv\Scripts\activate` |
+
+3. Install the app:
+
+   ```
+   pip install .
+   ```
+
+Next time, only the activate line is needed before starting the app.
+
+Using conda instead? `conda create -n retina-app python=3.11`, `conda activate retina-app`, then `pip install .`
+
+Only want the app, without the example files? `pip install git+https://github.com/harpazone/retina-app-public.git`
+
+## Try it
+
+From the app's folder, with the environment active:
+
+```
+retina-app                                                  # empty scene
+retina-app example_data/group_21dpf/dish_5fish_21dpf.json   # five real 21 dpf larvae, with camera movie
+retina-app examples/arc_two_sizes_inward_left.json          # two ellipses on a bottom screen
+retina-app examples/bowl_head_fixed.json                    # bowl rig
+retina-app examples/omr_bottom.json                         # OMR grating on a bottom screen
+```
+
+`python -m retina_app` works too, in place of `retina-app`.
+
+To check an installation: `python tests/run_all.py` (a few minutes; the last test exports a movie).
+
+## What it can do
+
+| | |
+|---|---|
+| Rigs | bottom projection, bowl, cylinder, flat side screen, real fish in a dish (free swimming) |
+| Stimuli | dots, ellipses, bars, fish, moving gratings, moving dots (random-dot kinematograms) |
+| Motion | still, sweeps, straight lines, keyframed paths, or tracked trajectories |
+| Fish | fixed or moving along a trajectory; optional camera movie of the fish |
+| Output | live preview, MP4 movies (rendered in parallel), PDF frames |
+
+![A forward-moving grating projected under the fish and its image on both retinas](docs/images/omr_bottom.png)
+
+*Optomotor response (OMR) stimulus on the bottom projection rig: black and white stripes (period 1 cm) moving from
+tail to head at 1 Hz, 0.3 cm below the eyes. Left and middle: the image on each retina (the floor falls on the dorsal
+retina); right: the top view. Open it with `retina-app examples/omr_bottom.json`.*
+
+## Using the app
+
+* **Top row:** choose the rig, the fish's age and the view (retina or visual field). **Advanced** holds rig
+  geometry, eye settings and the fish's position; **Export** saves movies, frames and scenes.
+* **Second row:** pick a stimulus, **+ add** a new one, or open **more** for its extra settings.
+* **Below that:** the few settings that matter for the selected stimulus (size, position, direction, speed...).
+* **Bottom:** play and the time slider.
+
+Scenes are saved as JSON files that others can open.
+
+## Your own fish: tracks and camera movie
+
+See what one of your fish saw of the others, from your own tracking and camera movie. To see what a finished scene
+looks like first, open `example_data/group_21dpf/dish_5fish_21dpf.json`.
+
+**1. Prepare the tracks.** The app needs, for every fish and every frame, x and y **in cm from the arena centre,
+y pointing up**, and the fish's **heading in degrees**. Most trackers give pixels from the top-left corner of the
+image, so convert first:
+
+```
+x_cm = (x_px - centre_x_px) / pixels_per_cm
+y_cm = (centre_y_px - y_px) / pixels_per_cm        # image rows run down, the app's y runs up
+```
+
+If your tracker gives no heading, take it from the centroid toward the head (or from the direction of swimming).
+Save the tracks in one of two formats:
+
+* **MATLAB `.mat`**: matrices of x, y and heading, one row per fish (or one column per fish), plus a variable
+  `fps`. Heading can be in any of three conventions; you choose which on import. Example:
+  `example_data/group_21dpf/tracks_5fish_21dpf.mat`.
+* **CSV**: columns `t, fish, x_cm, y_cm, heading_deg` (one row per fish per frame, `t` in seconds). Here the heading
+  must be **counter-clockwise from east (+x)**. Example: `examples/three_fish.csv`.
+
+**2. Import them.** File > Import fish trajectories. Pick the **observer** (the fish whose eyes you look through)
+and, if you like, a time window. Every other fish becomes a stimulus.
+
+**3. Choose the rig.** In the top row, set Rig to **real fish in a dish** to see the other fish as 3D bodies, with
+reflections from the water surface. Under Advanced > Rig geometry, set the water edge radius, the water depth and the swimming depth.
+
+**4. Add the camera movie (optional).** Advanced > Camera video > Load video, then:
+
+| Setting | What to enter |
+|---|---|
+| movie type | **whole arena in view** for an ordinary top-view movie |
+| movie fps | the camera's frame rate (check it: some files store the wrong value) |
+| movie time at scene t = 0 | when in the movie your tracks start, in seconds |
+| pixels per cm, arena centre x / y | the same numbers you used to convert the tracks |
+| image rows run down | ticked, for an ordinary movie |
+
+If the movie and the tracks line up, the observer's body from the movie sits exactly on its tracked position in the
+top view. If it doesn't, check these numbers first.
+
+**5. Export.** Export > Export MP4 writes the movie of both retinas next to the top view. Save the scene (File >
+Save as) to reopen it or share it.
+
+**Running experiments?** A rig script can log what it draws with `retina_app/stimlog.py`; File > Open stimulus log
+replays it.
+
+## Good to know
+
+* Eye geometry comes from a 7 dpf retina model (`tests/reference_retina_projection.py`). The 14 and 21 dpf settings are placeholders with the same
+  values.
+* The retina view is flipped like the real image on the retina (dorsal retina up). Switch View to "visual field"
+  to see the scene the right way up.
+* Details on the models, conventions and file formats: [docs/technical_notes.md](docs/technical_notes.md).
+
+## Citation
+
+The example data are from Harpaz et al. 2021, *Nature Communications*.
+
+## License
+
+MIT (see [LICENSE](LICENSE)).

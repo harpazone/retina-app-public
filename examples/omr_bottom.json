@@ -1,0 +1,76 @@
+{
+ "name": "OMR: bottom projection, grating moving tail to head (period 1 cm, 1 Hz)",
+ "duration_s": 10.0,
+ "fps": 30,
+ "rig": {
+  "type": "bottom",
+  "arena_diameter_cm": 9.5,
+  "background": 1.0,
+  "bowl_outer_diameter_cm": 5.9,
+  "bowl_wall_cm": 0.1,
+  "n_water": 1.333,
+  "n_wall": 1.49,
+  "refraction": true,
+  "cyl_inner_radius_cm": 2.0,
+  "cyl_wall_cm": 0.1,
+  "cyl_height_cm": 10.0,
+  "screen_distance_cm": 2.0,
+  "screen_az_deg": 90.0,
+  "screen_wall_cm": 0.1,
+  "screen_width_cm": 20.0,
+  "screen_height_cm": 10.0,
+  "dish_water_radius_cm": 6.3,
+  "dish_depth_cm": 0.8,
+  "dish_wall_radius_cm": 1.0,
+  "dish_fish_z_cm": 0.6,
+  "dish_floor": 0.7,
+  "dish_fish": 0.15,
+  "dish_reflections": true
+ },
+ "fish": {
+  "age": "7 dpf",
+  "eye": {
+   "eye_radius_um": 450.0,
+   "eye_height_cm": 0.3,
+   "eye_separation_cm": 0.12,
+   "eye_axis_forward_deg": 26.5,
+   "eye_field_deg": 163.0
+  },
+  "pose": {
+   "x_cm": 0.0,
+   "y_cm": 0.0,
+   "heading_deg": 90.0
+  },
+  "trajectory": null,
+  "body_length_cm": 0.5,
+  "body_width_cm": 0.085,
+  "track_point_frac": 0.359
+ },
+ "view": {
+  "retina_orientation": true,
+  "pixels": 241,
+  "export_pixels": 801,
+  "topview_halfwidth_cm": 1.5
+ },
+ "stimuli": [
+  {
+   "name": "grating",
+   "shape": "grating",
+   "frame": "arena",
+   "color": 0.0,
+   "on": [],
+   "distance_to": "center",
+   "period_cm": 1.0,
+   "speed_cm_s": 1.0,
+   "path": [
+    {
+     "t": 0,
+     "x_cm": 0.0,
+     "y_cm": 0.0,
+     "angle_deg": 90.0
+    }
+   ]
+  }
+ ],
+ "video": null
+}

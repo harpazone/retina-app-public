@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retina-app"
+version = "0.1.0"
+description = "See what a visual stimulus looks like on the retina of a larval zebrafish."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Roy Harpaz" }]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.17,<3",
+    "scipy>=1.3,<2",
+    "matplotlib>=3.1,<4",
+    "PyQt5>=5.12,<6; sys_platform != 'win32'",
+    # PyQt5 5.15.11+ wheels crash on Windows when the window opens (with the Qt 5.15.2 runtime pip pairs them with)
+    "PyQt5>=5.12,<5.15.11; sys_platform == 'win32'",
+    "imageio>=2.9,<3",
+    "imageio-ffmpeg>=0.4,<1",
+    "h5py>=2.10,<4",
+    "Pillow>=6,<13",
+]
+
+[project.urls]
+Homepage = "https://github.com/harpazone/retina-app-public"
+
+[project.scripts]
+retina-app = "retina_app.gui:main"
+
+[tool.setuptools]
+packages = ["retina_app"]
