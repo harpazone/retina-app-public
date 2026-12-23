@@ -31,6 +31,10 @@ On Windows, `py --list` shows which versions you have.
    pip install .
    ```
 
+   If pip stops with `File 'setup.py' not found`, the environment's Python or pip is too old. Check with
+   `python --version` (3.9 or newer is needed). On Windows, `py -3.11 -m venv .venv` makes the environment with a
+   given version. If Python is new enough, run `python -m pip install --upgrade pip` and try again.
+
 Next time, only the activate line is needed before starting the app.
 
 Using conda instead? `conda create -n retina-app python=3.11`, `conda activate retina-app`, then `pip install .`
