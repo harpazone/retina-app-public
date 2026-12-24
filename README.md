@@ -67,11 +67,21 @@ To check an installation: `python tests/run_all.py` (a few minutes; the last tes
 | Fish | fixed or moving along a trajectory; optional camera movie of the fish |
 | Output | live preview, MP4 movies (rendered in parallel), PDF frames |
 
-![A forward-moving grating projected under the fish and its image on both retinas](docs/images/omr_bottom.png)
+### Example movies
+
+![Movie: what fish 1 of the bundled five-fish example sees of the other four as they swim, on each retina and in a top view](docs/images/dish_5fish.gif)
+
+*Six seconds of the bundled five-fish example: as the larvae swim, their images move across both retinas of fish 1.
+Open it with `retina-app example_data/group_21dpf/dish_5fish_21dpf.json`.*
+
+![Movie: a forward-moving grating projected under the fish and its image on both retinas](docs/images/omr_bottom.gif)
 
 *Optomotor response (OMR) stimulus on the bottom projection rig: black and white stripes (period 1 cm) moving from
 tail to head at 1 Hz, 0.3 cm below the eyes. Left and middle: the image on each retina (the floor falls on the dorsal
 retina); right: the top view. Open it with `retina-app examples/omr_bottom.json`.*
+
+Both clips were exported with Export > Export MP4 and shortened to small GIFs so they play here; the app itself writes
+full-resolution MP4s.
 
 ## Using the app
 
