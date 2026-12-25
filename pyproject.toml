@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "See what a visual stimulus looks like on the retina of a larval zebrafish."
 readme = "README.md"
 license = { text = "MIT" }
-authors = [{ name = "Roy Harpaz" }]
+authors = [{ name = "Roy Harpaz" }, { name = "Minh Nguyet Nguyen" }, { name = "Florian Engert" }]
 requires-python = ">=3.9"
 dependencies = [
     "numpy>=1.17,<3",

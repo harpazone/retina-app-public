@@ -159,7 +159,13 @@ replays it.
 
 ## Citation
 
-The example data are from Harpaz et al. 2021, *Nature Communications*.
+If you use retina_app, please cite it: Harpaz R., Nguyen M. N., Engert F. *retina_app: see what a visual stimulus
+looks like on the retina of a larval zebrafish* (software). GitHub's **Cite this repository** button (right side of
+the repo page) gives the citation in APA and BibTeX.
+
+The example data are from Harpaz R., Nguyen M. N., Bahl A., Engert F. (2021). Precise visuomotor transformations
+underlying collective behavior in larval zebrafish. *Nature Communications* 12, 6578.
+https://doi.org/10.1038/s41467-021-26748-0
 
 ## License
 
