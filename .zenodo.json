@@ -4,7 +4,7 @@
   "description": "A desktop app that shows, frame by frame, the image a visual stimulus forms on each eye of a larval zebrafish, for bottom projection, bowl, cylinder, flat screen and free-swimming dish rigs, with export to MP4 movies and PDF frames.",
   "creators": [
     {"name": "Harpaz, Roy", "affiliation": "Harvard University"},
-    {"name": "Nguyen, Minh Nguyet"},
+    {"name": "Nguyen, Minh Nguyet", "affiliation": "Johns Hopkins University School of Medicine"},
     {"name": "Engert, Florian", "affiliation": "Harvard University"}
   ],
   "license": "MIT",
