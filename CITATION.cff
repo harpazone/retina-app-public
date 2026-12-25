@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "retina_app: see what a visual stimulus looks like on the retina of a larval zebrafish"
+authors:
+  - family-names: Harpaz
+    given-names: Roy
+    affiliation: Harvard University
+  - family-names: Nguyen
+    given-names: Minh Nguyet
+    affiliation: Johns Hopkins University School of Medicine
+  - family-names: Engert
+    given-names: Florian
+    affiliation: Harvard University
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/harpazone/retina-app-public"
+keywords:
+  - zebrafish
+  - retina
+  - vision
+  - visual stimulus
+  - behavior
+references:
+  - type: article
+    title: "Precise visuomotor transformations underlying collective behavior in larval zebrafish"
+    authors:
+      - family-names: Harpaz
+        given-names: Roy
+      - family-names: Nguyen
+        given-names: Minh Nguyet
+      - family-names: Bahl
+        given-names: Armin
+      - family-names: Engert
+        given-names: Florian
+    journal: "Nature Communications"
+    volume: 12
+    start: 6578
+    year: 2021
+    doi: 10.1038/s41467-021-26748-0

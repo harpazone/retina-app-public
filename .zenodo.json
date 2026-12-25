@@ -1,0 +1,15 @@
+{
+  "title": "retina_app: see what a visual stimulus looks like on the retina of a larval zebrafish",
+  "upload_type": "software",
+  "description": "A desktop app that shows, frame by frame, the image a visual stimulus forms on each eye of a larval zebrafish, for bottom projection, bowl, cylinder, flat screen and free-swimming dish rigs, with export to MP4 movies and PDF frames.",
+  "creators": [
+    {"name": "Harpaz, Roy", "affiliation": "Harvard University"},
+    {"name": "Nguyen, Minh Nguyet", "affiliation": "Johns Hopkins University School of Medicine"},
+    {"name": "Engert, Florian", "affiliation": "Harvard University"}
+  ],
+  "license": "MIT",
+  "keywords": ["zebrafish", "retina", "vision", "visual stimulus", "behavior"],
+  "related_identifiers": [
+    {"identifier": "10.1038/s41467-021-26748-0", "relation": "references", "scheme": "doi", "resource_type": "publication-article"}
+  ]
+}
