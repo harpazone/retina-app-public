@@ -164,8 +164,8 @@ replays it.
 If you use retina_app, please cite it: Harpaz R., Nguyen M. N., Engert F. *retina_app: see what a visual stimulus
 looks like on the retina of a larval zebrafish* (software). Zenodo. https://doi.org/10.5281/zenodo.25642488
 
-This DOI always points to the newest version; each release also has its own DOI, listed on the Zenodo page. GitHub's **Cite this repository** button (right side of
-the repo page) gives the citation in APA and BibTeX.
+This DOI always points to the newest version; each release also has its own DOI, listed on the Zenodo page.
+GitHub's **Cite this repository** button (right side of the repo page) gives the citation in APA and BibTeX.
 
 The example data are from Harpaz R., Nguyen M. N., Bahl A., Engert F. (2021). Precise visuomotor transformations
 underlying collective behavior in larval zebrafish. *Nature Communications* 12, 6578.
