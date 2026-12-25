@@ -51,6 +51,8 @@ retina-app example_data/group_21dpf/dish_5fish_21dpf.json   # five real 21 dpf l
 retina-app examples/arc_two_sizes_inward_left.json          # two ellipses on a bottom screen
 retina-app examples/bowl_head_fixed.json                    # bowl rig
 retina-app examples/omr_bottom.json                         # OMR grating on a bottom screen
+retina-app examples/omr_screen.json                         # OMR grating on a screen in front of the fish
+retina-app examples/rdk_bottom.json                         # moving dots (RDK) on a bottom screen
 ```
 
 `python -m retina_app` works too, in place of `retina-app`.
@@ -74,14 +76,20 @@ To check an installation: `python tests/run_all.py` (a few minutes; the last tes
 *Six seconds of the bundled five-fish example: as the larvae swim, their images move across both retinas of fish 1.
 Open it with `retina-app example_data/group_21dpf/dish_5fish_21dpf.json`.*
 
-![Movie: a forward-moving grating projected under the fish and its image on both retinas](docs/images/omr_bottom.gif)
+![Movie: a grating moving left to right on a flat screen in front of the fish, and its image on both retinas](docs/images/omr_screen.gif)
 
-*Optomotor response (OMR) stimulus on the bottom projection rig: black and white stripes (period 1 cm) moving from
-tail to head at 1 Hz, 0.3 cm below the eyes. Left and middle: the image on each retina (the floor falls on the dorsal
-retina); right: the top view. Open it with `retina-app examples/omr_bottom.json`.*
+*Optomotor response (OMR) stimulus on a flat screen 2 cm in front of the fish: black and white stripes (period
+0.75 cm) moving left to right at 1 Hz. Left and middle: the image on each retina; right: the top view and the screen
+as the fish faces it. Open it with `retina-app examples/omr_screen.json`.*
 
-Both clips were exported with Export > Export MP4 and shortened to small GIFs so they play here; the app itself writes
-full-resolution MP4s.
+![Movie: moving dots projected under the fish, half of them drifting from tail to head, and their image on both retinas](docs/images/rdk_bottom.gif)
+
+*Random-dot kinematogram (RDK) on the bottom projection rig, 0.3 cm below the eyes: 1 mm dots, half of them moving
+tail to head at 1 cm/s and the rest in random directions, each dot living 200 ms. Dots right under the fish look
+large on the dorsal retina, distant ones shrink toward the horizon. Open it with `retina-app examples/rdk_bottom.json`.*
+
+All three clips were exported with Export > Export MP4 and shortened to small GIFs so they play here; the app itself
+writes full-resolution MP4s.
 
 ## Using the app
 
