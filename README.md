@@ -55,6 +55,7 @@ retina-app examples/bowl_head_fixed.json                    # bowl rig
 retina-app examples/omr_bottom.json                         # OMR grating on a bottom screen
 retina-app examples/omr_screen.json                         # OMR grating on a screen in front of the fish
 retina-app examples/rdk_bottom.json                         # moving dots (RDK) on a bottom screen
+retina-app examples/omr_replay_dots.json                    # a real closed-loop trial replayed, with camera
 ```
 
 `python -m retina_app` works too, in place of `retina-app`.
@@ -84,11 +85,15 @@ Open it with `retina-app example_data/group_21dpf/dish_5fish_21dpf.json`.*
 0.75 cm) moving left to right at 1 Hz. Left and middle: the image on each retina; right: the top view and the screen
 as the fish faces it. Open it with `retina-app examples/omr_screen.json`.*
 
-![Movie: moving dots projected under the fish, half of them drifting from tail to head, and their image on both retinas](docs/images/rdk_bottom.gif)
+![Movie: a real fish swimming in a closed-loop experiment, replayed with moving dots under it, and the image on both retinas as it bouts](docs/images/omr_replay_dots.gif)
 
-*Random-dot kinematogram (RDK) on the bottom projection rig, 0.3 cm below the eyes: 1 mm dots, half of them moving
-tail to head at 1 cm/s and the rest in random directions, each dot living 200 ms. Dots right under the fish look
-large on the dorsal retina, distant ones shrink toward the horizon. Open it with `retina-app examples/rdk_bottom.json`.*
+*A real trial replayed: a fish swimming freely in a 9.2 cm dish during a closed-loop optomotor experiment, with the
+pattern under it centred on the fish and turned with a low-pass filtered copy of its heading every frame, as the rig
+logged it. Here the projected grating is replaced by moving dots (1 mm, all moving to the fish's left at 0.59 cm/s).
+During each bout the fish turns faster than the pattern, so the image swings across both retinas and then settles;
+around 7 s a brief tracking flip makes the pattern spin once. Right: the camera close-up of the fish, head up. The
+scene file holds the logged path and pattern keyframes and points to the camera clip next to it; opening it and
+exporting gives this movie. Eye settings: 7 dpf. Open it with `retina-app examples/omr_replay_dots.json`.*
 
 All three clips were exported with Export > Export MP4 and shortened to small GIFs so they play here; the app itself
 writes full-resolution MP4s.
