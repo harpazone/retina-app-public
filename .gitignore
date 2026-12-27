@@ -3,6 +3,7 @@ __pycache__/
 *.mp4
 *.pdf
 !example_data/**/*.mp4
+!examples/omr_replay_dots_camera.mp4
 .venv/
 build/
 *.egg-info/
